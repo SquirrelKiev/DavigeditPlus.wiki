@@ -1,5 +1,7 @@
 Welcome to the Davigedit++ wiki!
 
+installation instructions [here](https://github.com/SquirrelKiev/DavigeditPlus/blob/main/README.md)
+
 Everything is based off events. Essentially, if this happens, trigger everything in the event. For example, on this cannon firing, make the warrior teleport to a location. 
 Key terms are an event firing (the thing happening, e.g. picking up a rocket would fire the event OnPickup), 
 
